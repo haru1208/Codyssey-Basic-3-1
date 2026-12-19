@@ -1,0 +1,27 @@
+# SSH key files
+*.pem
+*.ppk
+*.key
+
+# Environment variables and API keys
+.env
+.env.*
+
+# AWS credentials
+.aws/
+*accessKeys*.csv
+*credentials*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local instructions and editor settings
+CLAUDE.md
+.claude/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
