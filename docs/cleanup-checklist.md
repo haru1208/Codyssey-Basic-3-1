@@ -87,4 +87,6 @@ False
 | 보안 그룹 | 추가 요금 없음 | 해당 없음 | [보안 그룹 문서](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-security-groups.html) |
 | 키페어 | 공식 문서에서 요금 항목을 찾지 못함 | 해당 없음 | [키페어 문서](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html) |
 
+**중지하지 않고 종료한 이유:** 서버 요금은 켜져 있는 동안만 나가지만, 저장 공간은 서버를 꺼도 파일이 남아 있어서 계속 요금이 나갑니다. 그래서 중지만 하지 않고 종료까지 한 뒤, 저장 공간이 남지 않았는지 다시 조회했습니다.
+
 **비용 발생 여부:** 이 계정은 무료 플랜이라, 유료 플랜으로 바꾸지 않는 한 요금이 청구되지 않습니다. ([무료 플랜 안내](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier-plans.html))
