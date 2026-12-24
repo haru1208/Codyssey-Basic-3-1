@@ -10,7 +10,7 @@
 
 ```txt
 계정 메뉴
-  practice-user @ 2325-2410-3598
+  practice-user @ ****-****-****
 리전 선택
   아시아 태평양(서울) ap-northeast-2
 ```
@@ -25,14 +25,14 @@
 | AWSCloudShellFullAccess | CloudShell 사용 |
 | AWSCloudTrail_ReadOnlyAccess | CloudTrail 이벤트 기록 조회 |
 
-CloudShell에서 계정 번호와 사용자 ARN을 확인했습니다.
+CloudShell에서 계정 번호와 사용자 ARN을 확인했습니다. 공개 저장소이므로 계정 번호와 사용자 ID는 `*`로 가렸습니다.
 
 ```txt
 ~ $ aws sts get-caller-identity
 {
-    "UserId": "AIDATMI4EH6XDVFCVZKJU",
-    "Account": "232524103598",
-    "Arn": "arn:aws:iam::232524103598:user/practice-user"
+    "UserId": "AIDA*****************",
+    "Account": "************",
+    "Arn": "arn:aws:iam::************:user/practice-user"
 }
 ```
 

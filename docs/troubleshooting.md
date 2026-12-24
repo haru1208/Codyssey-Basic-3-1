@@ -72,7 +72,7 @@ ubuntu@ip-172-31-37-158:~$ python3 call_once.py
 **오류 메시지 원문:**
 
 ```txt
-User: arn:aws:iam::232524103598:user/practice-user is not authorized to perform: compute-optimizer:GetEnrollmentStatus on resource: * because no identity-based policy allows the compute-optimizer:GetEnrollmentStatus action
+User: arn:aws:iam::************:user/practice-user is not authorized to perform: compute-optimizer:GetEnrollmentStatus on resource: * because no identity-based policy allows the compute-optimizer:GetEnrollmentStatus action
 ```
 
 **원인:** Compute Optimizer는 인스턴스 크기를 추천하는 기능이며, `practice-user`에게는 이 기능을 조회할 권한을 주지 않았습니다.
